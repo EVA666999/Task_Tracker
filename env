@@ -1,0 +1,6 @@
+# Настройки базы данных
+POSTGRES_USER=postgres
+POSTGRES_PASSWORD=Kohkau11999
+POSTGRES_DB=tast_bd_1
+DB_HOST=localhost
+DB_PORT=5432
